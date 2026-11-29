@@ -33,4 +33,4 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 29. What to do when a locksmith wants cash only
 30. Keyless entry or key fob failure: locksmith vs. dealer
 31. Emergency locksmith in [city] — repeatable city template, only with verified listings (start with the largest metros)
-32. Locksmith costs on holidays (Thanksgiving, Christmas, New Year's) and how to avoid the holiday markup
+- [x] 32. Locksmith costs on holidays (Thanksgiving, Christmas, New Year's) and how to avoid the holiday markup (`locksmith-holiday-cost-thanksgiving-christmas`)

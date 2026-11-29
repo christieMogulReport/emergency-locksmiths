@@ -32,7 +32,7 @@ There is no single national price. Different sources measure different things, s
 | [This Old House, locksmith cost](https://www.thisoldhouse.com/home-finances/locksmith-cost) (updated March 10, 2026) | Unlocking a house: **$169 to $205**; emergency and after-hours service costs more. | Cost figures come from Homewyse estimates, per the article. |
 | [Lockwiz Locksmith (a Massachusetts locksmith company's blog)](https://lockwizlocksmith.com/blog/how-much-does-an-emergency-locksmith-cost/) | Home lockout after hours or weekend: **$150 to $250**. Daytime: $75 to $150. After-hours surcharge: $20 to $75 on top of the standard rate. | One company's estimate for its own area. Useful as a sanity check, not a national figure. |
 
-**What to take from this:** at 2 a.m., a fair all-in price for a plain home lockout in much of the country is likely somewhere around **$150 to $250**, and it can run higher in big cities, in rural areas where the locksmith drives far, or on holidays. Prices under about $100 at night deserve questions, and prices of $15 to $45 are a warning sign, not a bargain (see below). These are our reading of the sources above, not a guarantee for your city.
+**What to take from this:** at 2 a.m., a fair all-in price for a plain home lockout in much of the country is likely somewhere around **$150 to $250**, and it can run higher in big cities, in rural areas where the locksmith drives far, or on holidays (see [holiday locksmith costs](/locksmith-holiday-cost-thanksgiving-christmas/)). Prices under about $100 at night deserve questions, and prices of $15 to $45 are a warning sign, not a bargain (see below). These are our reading of the sources above, not a guarantee for your city.
 
 ### Related prices people ask about
 

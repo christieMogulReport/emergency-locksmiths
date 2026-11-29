@@ -53,7 +53,7 @@ Each source counts the job a little differently (some include the trip fee, some
 
 ## What drives the price
 
-- **Time of day and day of week.** Every source above charges more after hours, on weekends, and on holidays. HomeGuide adds that if a locksmith squeezes you into a full schedule, you may pay the emergency rate even during the day ([HomeGuide](https://homeguide.com/costs/locksmith-cost)).
+- **Time of day and day of week.** Every source above charges more after hours, on weekends, and on holidays ([what's normal on a holiday](/locksmith-holiday-cost-thanksgiving-christmas/)). HomeGuide adds that if a locksmith squeezes you into a full schedule, you may pay the emergency rate even during the day ([HomeGuide](https://homeguide.com/costs/locksmith-cost)).
 - **The trip fee and how it's quoted.** Many locksmiths charge a set service fee to show up, then an hourly rate or a set price for the job, and some add mileage ([Locksmith Ledger](https://www.locksmithledger.com/home/article/55401654/results-are-in-2026-national-average-price-survey)). That's why a "$20 per lock" rekey and a "$200" rekey quote can both be honest: one leaves out the visit. Ask for the total.
 - **Where you live.** Urban rates are usually higher; rural or out-of-area addresses can mean a bigger trip fee ([HomeGuide](https://homeguide.com/costs/locksmith-cost)).
 - **The lock itself.** High-security, electronic, and smart locks cost more to open, rekey, or replace. Angi lists a standard deadbolt at $30 to $70 for the hardware and a high-security lock at $100 to $400 ([Angi](https://www.angi.com/articles/keys-home-locksmith-assistance-and-costs.htm)).
