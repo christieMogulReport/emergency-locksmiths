@@ -14,7 +14,7 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 10. Broken key stuck in the lock: what to do and what extraction costs (`broken-key-stuck-in-lock-extraction-cost`)
 - [x] 11. Locked out of your apartment: landlord, locksmith, or maintenance? Who pays (`locked-out-of-apartment-who-pays`)
 - [x] 12. Moved into a new home or apartment: rekey checklist and cost (`moved-into-new-home-rekey-checklist-cost`)
-13. What is the $19 locksmith quote? Bait-and-switch explained, with real complaints
+- [x] 13. What is the $19 locksmith quote? Bait-and-switch explained, with real complaints (`19-dollar-locksmith-quote-bait-and-switch`)
 14. Does homeowners or renters insurance cover a break-in lock repair?
 15. Locksmith after-hours fee: is the surcharge normal? (nights, weekends, holidays)
 16. Smart lock locked out or dead battery: what to do
