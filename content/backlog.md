@@ -16,7 +16,7 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 12. Moved into a new home or apartment: rekey checklist and cost (`moved-into-new-home-rekey-checklist-cost`)
 - [x] 13. What is the $19 locksmith quote? Bait-and-switch explained, with real complaints (`19-dollar-locksmith-quote-bait-and-switch`)
 - [x] 14. Does homeowners or renters insurance cover a break-in lock repair? (`does-insurance-cover-break-in-lock-repair`)
-15. Locksmith after-hours fee: is the surcharge normal? (nights, weekends, holidays)
+- [x] 15. Locksmith after-hours fee: is the surcharge normal? (nights, weekends, holidays) (`locksmith-after-hours-fee-surcharge`)
 16. Smart lock locked out or dead battery: what to do
 17. Lockout with a child or pet inside: when to call 911 vs. a locksmith
 18. Does roadside assistance (AAA, insurance, car maker) unlock your car for free?
