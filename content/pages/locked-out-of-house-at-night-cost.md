@@ -10,7 +10,7 @@ draft: false
 
 ## If someone is in danger, stop here
 
-Call **911** if a child, a vulnerable adult, or a pet is locked inside, someone inside needs urgent medication, or there is a fire or gas hazard (a stove left on, for example). Police and fire crews treat that as an emergency. For an ordinary locked door with nobody at risk, a locksmith is the right call, not the police ([Vivint](https://www.vivint.com/resources/article/locked-out-of-house-what-to-do), [Public Locksmith](https://blog.publiclocks.com/locked-out-of-house-what-to-do)).
+Call **911** if a child, a vulnerable adult, or a pet is locked inside, someone inside needs urgent medication, or there is a fire or gas hazard (a stove left on, for example). Police and fire crews treat that as an emergency (more in [lockout with a child or pet inside: 911 or a locksmith?](/lockout-child-or-pet-inside-911-or-locksmith/)). For an ordinary locked door with nobody at risk, a locksmith is the right call, not the police ([Vivint](https://www.vivint.com/resources/article/locked-out-of-house-what-to-do), [Public Locksmith](https://blog.publiclocks.com/locked-out-of-house-what-to-do)).
 
 ## Steps to take right now (in order)
 
