@@ -22,7 +22,7 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 18. Does roadside assistance (AAA, insurance, car maker) unlock your car for free? (`does-roadside-assistance-unlock-car-free`)
 - [x] 19. Business lockout: commercial locksmith emergency costs and what to ask (`business-lockout-commercial-locksmith-cost`)
 - [x] 20. Locked out of a storefront or office after hours: landlord, alarm company, and locksmith order of calls (`locked-out-of-storefront-office-after-hours-who-to-call`)
-21. Door damaged after a break-in: emergency board-up, door repair, and lock replacement
+- [x] 21. Door damaged after a break-in: emergency board-up, door repair, and lock replacement (`door-damaged-after-break-in-board-up-repair`)
 22. Mobile locksmith vs. locksmith shop: differences and which to call
 23. Locksmith licensing by state: which states require it and how to check
 24. How to report a locksmith scam (FTC, state attorney general, BBB, card dispute)
