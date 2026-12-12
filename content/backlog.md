@@ -25,7 +25,7 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 21. Door damaged after a break-in: emergency board-up, door repair, and lock replacement (`door-damaged-after-break-in-board-up-repair`)
 - [x] 22. Mobile locksmith vs. locksmith shop: differences and which to call (`mobile-locksmith-vs-locksmith-shop`)
 - [x] 23. Locksmith licensing by state: which states require it and how to check (`locksmith-licensing-by-state`)
-24. How to report a locksmith scam (FTC, state attorney general, BBB, card dispute)
+- [x] 24. How to report a locksmith scam (FTC, state attorney general, BBB, card dispute) (`how-to-report-locksmith-scam`)
 25. Ex-partner or roommate moved out: when and how to change the locks
 26. Locked out of a safe or lockbox: who can open it and the cost
 27. Garage side door and sliding door lockouts: options that avoid damage
