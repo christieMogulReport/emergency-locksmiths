@@ -26,7 +26,7 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 22. Mobile locksmith vs. locksmith shop: differences and which to call (`mobile-locksmith-vs-locksmith-shop`)
 - [x] 23. Locksmith licensing by state: which states require it and how to check (`locksmith-licensing-by-state`)
 - [x] 24. How to report a locksmith scam (FTC, state attorney general, BBB, card dispute) (`how-to-report-locksmith-scam`)
-25. Ex-partner or roommate moved out: when and how to change the locks
+- [x] 25. Ex-partner or roommate moved out: when and how to change the locks (`ex-partner-roommate-moved-out-change-locks`)
 26. Locked out of a safe or lockbox: who can open it and the cost
 27. Garage side door and sliding door lockouts: options that avoid damage
 28. How to pick a locksmith before you need one (save a number in your phone)
