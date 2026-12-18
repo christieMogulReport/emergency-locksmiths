@@ -29,7 +29,7 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 25. Ex-partner or roommate moved out: when and how to change the locks (`ex-partner-roommate-moved-out-change-locks`)
 - [x] 26. Locked out of a safe or lockbox: who can open it and the cost (`locked-out-of-safe-or-lockbox-cost`)
 - [x] 27. Garage side door and sliding door lockouts: options that avoid damage (`garage-side-door-sliding-door-lockout`)
-28. How to pick a locksmith before you need one (save a number in your phone)
+- [x] 28. How to pick a locksmith before you need one (save a number in your phone) (`how-to-pick-a-locksmith-before-you-need-one`)
 - [x] 29. What to do when a locksmith wants cash only (`locksmith-wants-cash-only`)
 - [x] 30. Keyless entry or key fob failure: locksmith vs. dealer (`key-fob-not-working-locksmith-vs-dealer`)
 31. Emergency locksmith in [city] — repeatable city template, only with verified listings (start with the largest metros)
