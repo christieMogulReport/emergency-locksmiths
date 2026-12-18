@@ -32,5 +32,17 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 28. How to pick a locksmith before you need one (save a number in your phone) (`how-to-pick-a-locksmith-before-you-need-one`)
 - [x] 29. What to do when a locksmith wants cash only (`locksmith-wants-cash-only`)
 - [x] 30. Keyless entry or key fob failure: locksmith vs. dealer (`key-fob-not-working-locksmith-vs-dealer`)
-31. Emergency locksmith in [city] — repeatable city template, only with verified listings (start with the largest metros)
+31. Emergency locksmith in [city] — repeatable city template, only with verified listings (expanded into 31a–31e below)
+- [ ] 31a. Emergency locksmith in Austin, TX (`emergency-locksmith-austin-tx`) — listings: `content/verified-listings/cities.json` → Austin (4 verified)
+- [ ] 31b. Emergency locksmith in Houston, TX (`emergency-locksmith-houston-tx`) — listings: `content/verified-listings/cities.json` → Houston (4 verified)
+- [ ] 31c. Emergency locksmith in Los Angeles, CA (`emergency-locksmith-los-angeles-ca`) — listings: `content/verified-listings/cities.json` → Los Angeles (5 verified)
+- [ ] 31d. Emergency locksmith in Chicago, IL (`emergency-locksmith-chicago-il`) — listings: `content/verified-listings/cities.json` → Chicago (4 verified)
+- [ ] 31e. Emergency locksmith in New York City, NY (`emergency-locksmith-new-york-city-ny`) — listings: `content/verified-listings/cities.json` → New York City (5 verified)
+
+**City pages (item 31): repeatable structure.** Verified local locksmiths for the first five cities are saved in `content/verified-listings/cities.json` (see `content/verified-listings/README.md`), checked 2026-12-18. Build one city page per night, in the order below. Each city page uses the same structure:
+1. **Short answer** for someone locked out in that city right now.
+2. **Local licensing lookup:** who licenses locksmiths there and the official lookup link (Texas DPS TOPS for Austin and Houston; California BSIS/DCA for Los Angeles; Illinois IDFPR for Chicago; NYC DCWP for New York City), linked to `/locksmith-licensing-by-state/`.
+3. **Typical lockout price ranges**, from cited sources (national ranges already used on `/locksmith-cost-price-list/`, plus any cited local source). Never invent local prices.
+4. **Scam warning signs** for that city, linked to `/how-to-tell-if-locksmith-is-scam-checklist/` and `/how-to-find-legitimate-24-hour-locksmith/`. Keep lead-gen and pay-per-call links off these pages.
+5. **Verified local locksmiths table** from `content/verified-listings/cities.json`: name, street address, phone, website, 24/7 or emergency scope, and license status exactly as recorded (`verified_official`, `self_reported_on_site`, or `not_listed_on_site`). Say "call to confirm" and give the verification date. Re-check each business's site and license on the night of publishing; drop any that no longer check out, and never add unverified businesses.
 - [x] 32. Locksmith costs on holidays (Thanksgiving, Christmas, New Year's) and how to avoid the holiday markup (`locksmith-holiday-cost-thanksgiving-christmas`)

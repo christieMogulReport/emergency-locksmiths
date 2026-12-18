@@ -1,0 +1,300 @@
+{
+  "verified_on": "2026-12-18",
+  "notes": [
+    "Every name, address, phone, website, hours and service scope below was read on the business's own live website on 2026-12-18. Nothing is estimated or invented.",
+    "Hours and 24/7 claims are what the business states on its own site. Call to confirm availability before relying on it.",
+    "license.status values: verified_official = matched in an official government open-data dataset (dataset URL given); self_reported_on_site = license number printed on the business's own site, not checked against the official lookup; not_listed_on_site = no license number found on the business's site.",
+    "No listing is an endorsement, and no listing is paid or affiliate. Re-check each business's site and license before publishing or refreshing a city page.",
+    "These files are source data only; build.py builds pages only from content/pages/*.md."
+  ],
+  "license_lookups": {
+    "TX": {"agency": "Texas Department of Public Safety, Private Security Program", "lookup_url": "https://tops.portal.texas.gov/psp-self-service/search", "automated_check": "Not completed: TOPS is an interactive JavaScript app and no Texas open-data dataset of private security/locksmith licenses was found. All Texas license numbers below are self-reported or not listed."},
+    "CA": {"agency": "California Bureau of Security and Investigative Services (BSIS), via DCA License Search", "lookup_url": "https://search.dca.ca.gov/", "automated_check": "Not completed: two automated form submissions to search.dca.ca.gov/results were redirected/returned 404. All California license numbers below are self-reported or not listed."},
+    "IL": {"agency": "Illinois Department of Financial and Professional Regulation (IDFPR)", "lookup_url": "https://idfpr.illinois.gov/checklicense.html", "open_data_url": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json", "automated_check": "Checked against the State of Illinois Professional Licensing open dataset (illinois-edp.data.socrata.com, dataset pzzh-kp68) on 2026-12-18."},
+    "NYC": {"agency": "NYC Department of Consumer and Worker Protection (DCWP)", "lookup_url": "https://a866-dcwpbp.nyc.gov/search", "open_data_url": "https://data.cityofnewyork.us/resource/w7w3-xahh.json", "automated_check": "Checked against NYC Open Data 'Issued Licenses' (w7w3-xahh; dataset last updated 2026-11-27) on 2026-12-18. DCWP locksmith licenses in this dataset are listed under individual licensees' names."}
+  },
+  "cities": [
+    {
+      "city": "Austin", "state": "TX", "slug": "emergency-locksmith-austin-tx", "license_jurisdiction": "TX",
+      "listings": [
+        {
+          "name": "512 Locksmith",
+          "address": "3536 Bee Cave Rd #214, Austin, TX 78746",
+          "address_note": "Office address on the contact page; the business says it is a mobile service and asks customers to call first before visiting.",
+          "phone": "(512) 777-0021",
+          "website": "https://512locksmith.com/",
+          "hours_and_emergency": "Dispatch available 24 hours a day, weekends and holidays included; mobile service to cars, homes and businesses across Greater Austin.",
+          "services": ["emergency lockouts", "automotive", "residential", "commercial"],
+          "license": {"number": "B07298601", "status": "self_reported_on_site", "detail": "Site says Texas DPS lists 512 LOCKSMITH with an active Class B locksmith license, number B07298601."},
+          "sources": ["https://512locksmith.com/", "https://512locksmith.com/contact"]
+        },
+        {
+          "name": "Lock Solid TX",
+          "address": "60 Navasota St, Austin, TX 78702",
+          "phone": "(512) 659-0774",
+          "website": "https://locksolidtx.com/",
+          "hours_and_emergency": "Mobile locksmith; site says it offers quick response times 24 hours a day, 7 days a week, and 24-hour fast response emergency service.",
+          "services": ["automotive", "residential", "commercial"],
+          "license": {"number": "B07290301", "status": "self_reported_on_site", "detail": "Site footer shows L.N.# B07290301."},
+          "sources": ["https://locksolidtx.com/"]
+        },
+        {
+          "name": "iLocks Service",
+          "address": "111 West Anderson Lane Suite D219, Austin, TX 78752",
+          "phone": "(512) 955-8480",
+          "website": "https://ilocksservice.com/",
+          "hours_and_emergency": "Store hours 9am-5pm; mobile service 24/7; contact page says service hours 'ALWAYS OPEN 24/7'.",
+          "services": ["emergency lockouts", "automotive", "residential", "commercial"],
+          "license": {"number": null, "status": "not_listed_on_site", "detail": "No license number was visible in the homepage, services or contact page text fetched on 2026-12-18 (a search-result snapshot showed 'Lic. #B28581701', but it could not be confirmed on the live page)."},
+          "sources": ["https://ilocksservice.com/", "https://ilocksservice.com/services/", "https://ilocksservice.com/contact/"]
+        },
+        {
+          "name": "South Austin Locksmith",
+          "address": "501 East Stassney Lane, Austin, TX 78745",
+          "phone": "(512) 777-0915",
+          "website": "https://south-austin-locksmith.com/",
+          "hours_and_emergency": "Mobile locksmiths for home, business or vehicle; site says 'Call 24/7 for urgent help.'",
+          "services": ["emergency lockouts", "home locks", "car keys", "business locks"],
+          "license": {"number": null, "status": "not_listed_on_site", "detail": "No license number found on the homepage."},
+          "sources": ["https://south-austin-locksmith.com/"]
+        }
+      ],
+      "excluded": [
+        "Falcon Locksmith (12612 N Lamar Blvd): dropped as questionable; its homepage cover image is named 'Locksmith-Directory-Listings-cover'.",
+        "Okey DoKey Locksmith Austin: mobile service 8am to midnight, not 24-hour, and no public storefront.",
+        "Austin TX Locksmiths LLC: open 7 days 6 AM to 12 AM, not 24-hour.",
+        "Millennium Locksmith: hours listed Mon-Sat 9am-7pm.",
+        "Cedar Park Lock and Key: shop hours only; after-hours only 'sometimes'.",
+        "Zach's Mobile Locksmith: 24/7 but no street address published.",
+        "WOW Locks: statewide company using an 844 toll-free number; no Austin street address found."
+      ]
+    },
+    {
+      "city": "Houston", "state": "TX", "slug": "emergency-locksmith-houston-tx", "license_jurisdiction": "TX",
+      "listings": [
+        {
+          "name": "Houston 247 Locksmiths",
+          "address": "2217 W 34th St Unit D, Houston, TX 77018",
+          "address_note": "Site describes the location as Heights / Garden Oaks.",
+          "phone": "(832) 978-9200",
+          "website": "https://houston247locksmiths.com/",
+          "hours_and_emergency": "Open 24 hours, 7 days a week; 24/7 emergency locksmith for car keys, lockouts, rekeying and commercial work.",
+          "services": ["car keys", "lockouts", "rekeying", "commercial"],
+          "license": {"number": "B28695601", "status": "self_reported_on_site", "detail": "Site says licensed in Texas, DPS B28695601."},
+          "sources": ["https://houston247locksmiths.com/"]
+        },
+        {
+          "name": "Alamo Key & Lock",
+          "address": "5415 Pinemont Dr, Houston, TX 77092",
+          "phone": "(713) 688-3887",
+          "website": "https://alamokeyandlock.com/",
+          "hours_and_emergency": "Site says emergency locksmith professionals are available 24 hours a day, 7 days a week, for house and car lockouts.",
+          "services": ["residential", "commercial", "automotive", "access control"],
+          "license": {"number": "B17986", "status": "self_reported_on_site", "detail": "Site says 'Our locksmith license is #B17986' from the Texas Department of Public Safety (printed in a shorter format than the other Texas numbers)."},
+          "sources": ["https://alamokeyandlock.com/"]
+        },
+        {
+          "name": "Airborne Locksmith",
+          "address": "2725 Chimney Rock Rd, Houston, TX 77056",
+          "phone": "(713) 955-5554",
+          "website": "https://airbornelocksmiths.com/",
+          "hours_and_emergency": "Houston store open 7 AM-9 PM daily; site says Houston locksmith service runs 24/7 by phone, including emergency lockouts.",
+          "services": ["residential", "commercial", "emergency lockouts", "safes"],
+          "license": {"number": "B11650201", "status": "self_reported_on_site", "detail": "Site says licensed, license B11650201."},
+          "sources": ["https://airbornelocksmiths.com/"]
+        },
+        {
+          "name": "Howard Safe & Lock",
+          "address": "826 E 14th St, Houston, TX 77009",
+          "phone": "713-869-0581",
+          "website": "https://howardsafeandlock.com/",
+          "hours_and_emergency": "Site lists '24/7 Hour Emergency Locksmith' and says its emergency locksmith team is available around the clock.",
+          "services": ["residential", "commercial", "automotive", "safes"],
+          "license": {"number": "B04126601", "status": "self_reported_on_site", "detail": "Site shows License #: B04126601."},
+          "sources": ["https://howardsafeandlock.com/"]
+        }
+      ],
+      "excluded": [
+        "King Safe & Lock: shares phone (713) 465-0055 and the 8429 Katy Fwy address with Houston Safe & Lock, whose shops keep regular hours; conflicting.",
+        "Houston Safe & Lock: shop hours Mon-Fri 8:30-5, Sat 9-4; no 24-hour claim found.",
+        "7Days Locksmith LLC: address listed but no hours or 24/7 statement found on its site.",
+        "Lightning Locksmith: says fully mobile; no street address found."
+      ]
+    },
+    {
+      "city": "Los Angeles", "state": "CA", "slug": "emergency-locksmith-los-angeles-ca", "license_jurisdiction": "CA",
+      "listings": [
+        {
+          "name": "A.S.A.P. Lock & Key",
+          "address": "8635 Truxton Avenue, Los Angeles, California 90045",
+          "phone": "(310) 641-2839",
+          "website": "https://www.asaplockla.com/",
+          "hours_and_emergency": "Contact page lists store hours as '24 Hours Emergency Service'; site says it provides 24/7 mobile emergency locksmith services. Family-owned, serving LA since 1984.",
+          "services": ["residential", "commercial", "automotive"],
+          "license": {"number": "LCO 2746", "status": "self_reported_on_site", "detail": "Contact page shows Certification #: LCO 2746."},
+          "sources": ["https://www.asaplockla.com/", "https://www.asaplockla.com/contact-24-7-locksmith"]
+        },
+        {
+          "name": "Lockangeles LA",
+          "address": "4080 Glencoe Ave, Marina Del Rey, CA 90292",
+          "phone": "(310) 997-6304",
+          "website": "https://lockangelesla.com/",
+          "hours_and_emergency": "Open 24 hours, 7 days; mobile locksmith for car keys, lockouts, home and business locks.",
+          "services": ["car keys", "lockouts", "home", "business"],
+          "license": {"number": "7079", "status": "self_reported_on_site", "detail": "Site shows 'CA Lic. #7079' (no LCO prefix shown)."},
+          "sources": ["https://lockangelesla.com/"]
+        },
+        {
+          "name": "Westpoint Locksmith",
+          "address": "10837 National Blvd, Los Angeles, CA 90064",
+          "phone": "(310) 295-4040",
+          "website": "https://westpointlocksmith.com/",
+          "hours_and_emergency": "Open 24 hours, 7 days a week; site says it answers the phone 24/7. Family-owned.",
+          "services": ["residential", "commercial", "automotive"],
+          "license": {"number": null, "status": "not_listed_on_site", "detail": "Site says it and its technicians are licensed and registered with BSIS, but shows no license number."},
+          "sources": ["https://westpointlocksmith.com/"]
+        },
+        {
+          "name": "Noble Locksmith Los Angeles",
+          "address": "112 E 5th St, Los Angeles, CA 90013",
+          "address_note": "Downtown LA. Site footer says Noble Locksmith locations are independently owned and operated by franchisees.",
+          "phone": "213-955-7687",
+          "website": "https://noblelocksmithla.com/",
+          "hours_and_emergency": "Hours listed as Mon-Sun: 24 Hour Emergency Mobile Service.",
+          "services": ["residential", "commercial", "automotive", "emergency lockouts"],
+          "license": {"number": "LCO-8228", "status": "self_reported_on_site", "detail": "Site HTML shows 'CA Locksmith License #LCO-8228'."},
+          "sources": ["https://noblelocksmithla.com/"]
+        },
+        {
+          "name": "LLA Services Inc",
+          "address": "5622 Santa Monica Blvd #1, Los Angeles, CA 90038",
+          "address_note": "The business says this is its registered business address, not a storefront, and asks customers not to visit.",
+          "phone": "(323) 426-4720",
+          "website": "https://247llaservicesinc.com/",
+          "hours_and_emergency": "Open 24 hours, 7 days a week, nights, weekends and holidays included; mobile service for homes, businesses and cars.",
+          "services": ["lock changes", "rekeys", "commercial door hardware", "lockouts", "car keys"],
+          "license": {"number": "LCO 6644", "status": "self_reported_on_site", "detail": "Site says Locksmith Company license LCO 6644, issued to LLA Services Inc."},
+          "sources": ["https://247llaservicesinc.com/"]
+        }
+      ],
+      "excluded": [
+        "Pro Key Locksmith Inc.: only 'Granada Hills, CA 91344' shown, no street address.",
+        "Plaza Lock & Key, Flam's Key Service, Abe's Lock & Key: established storefronts, but no 24-hour emergency service stated.",
+        "West Coast Locksmith: advertises service in San Diego and San Francisco too; not used."
+      ]
+    },
+    {
+      "city": "Chicago", "state": "IL", "slug": "emergency-locksmith-chicago-il", "license_jurisdiction": "IL",
+      "listings": [
+        {
+          "name": "Omega Locksmith",
+          "address": "4346 W 51st St, Chicago, IL 60632",
+          "phone": "(773) 277-5625",
+          "website": "https://www.omegalocksmith.com/",
+          "hours_and_emergency": "Shop hours Monday-Sunday 9 AM-7 PM; mobile emergency service 24/7. Family-operated since 2006.",
+          "services": ["automotive", "commercial", "residential", "emergency lockouts"],
+          "license": {"number": "191-000821", "status": "verified_official", "detail": "Illinois open data: LICENSED LOCKSMITH 191000821, ACTIVE, JOSE M HERNANDEZ JR, businessdba OMEGA LOCKS, expiration 05/31/2029. Site names owner Jose M. Hernandez Jr. and license #191-000821.", "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"},
+          "sources": ["https://www.omegalocksmith.com/", "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"]
+        },
+        {
+          "name": "Nonstop Locksmith",
+          "address": "1310 W Madison St, Chicago IL 60607",
+          "address_note": "Site also lists 3035 W Montrose, Chicago IL 60618.",
+          "phone": "312-929-2230",
+          "website": "https://nonstoplocksmith.com/",
+          "hours_and_emergency": "Site says it provides locksmith services 24/7, with 24 hour emergency locksmith service. Store counters have daytime hours (Madison: Mon-Sat 9am-5pm).",
+          "services": ["emergency lockouts", "automotive lockouts", "residential", "commercial", "high security"],
+          "license": {"number": "192000278", "status": "verified_official", "detail": "Illinois open data: LICENSED LOCKSMITH AGENCY 192000278, NON-STOP LOCKSMITH INC (DBA ET LOCKSMITH & SECURITY), ACTIVE, expiration 08/31/2029. A branch-office license 193000025 at the 60607 address shows NOT RENEWED (expired 08/31/2026). No license number on the site.", "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"},
+          "sources": ["https://nonstoplocksmith.com/", "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"]
+        },
+        {
+          "name": "The Professional Locksmith",
+          "address": "3400 N Kedzie Ave. Chicago, IL 60618",
+          "address_note": "Site also lists 291 N Union Ave, Suite A, Chicago, IL 60661, (312) 792-2222.",
+          "phone": "(312) 796-0901",
+          "website": "https://www.theprolock.com/",
+          "hours_and_emergency": "Site title reads '24/7 Emergency Locksmith'; residential, commercial and car locksmith services. 24/7 is stated only in the page title, so confirm by phone.",
+          "services": ["residential", "commercial", "car"],
+          "license": {"number": "192000311", "status": "verified_official", "detail": "Illinois open data: LICENSED LOCKSMITH AGENCY 192000311, THE PROFESSIONAL LOCKSMITH INC, ACTIVE, Chicago 60618, expiration 08/31/2029. No license number on the site.", "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"},
+          "sources": ["https://www.theprolock.com/", "https://www.theprolock.com/contact", "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"]
+        },
+        {
+          "name": "Secure Locks",
+          "address": "644 W Addison, Chicago, IL 60613",
+          "address_note": "Site calls this the Lakeview Shop; it also lists Norwood Park Shop 6120 N Milwaukee Ave, Chicago, IL 60646, and mobile locations.",
+          "phone": "+1 (773) 295-6821",
+          "phone_note": "Site lists several numbers, including toll-free +1 (844) 878-8667 and +1 (312) 584-4883.",
+          "website": "https://securelocks.net/chicago-il/",
+          "hours_and_emergency": "Site says 24/7 emergency service in Chicago for vehicle, home or office lockouts.",
+          "services": ["automotive", "residential", "commercial", "lockouts"],
+          "license": {"number": "192000322", "status": "verified_official", "detail": "Illinois open data: LICENSED LOCKSMITH AGENCY 192000322, SECURE LOCKS INC, ACTIVE, Wheeling 60090, expiration 08/31/2029. Name match only; the licensed address is in Wheeling. No license number on the site.", "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"},
+          "sources": ["https://securelocks.net/chicago-il/", "https://securelocks.net/lockout-service/", "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"]
+        }
+      ],
+      "excluded": [
+        "Keyway Lock & Security (3820 W 79th St): Illinois open data shows agency license 192000275 KEYWAY LOCK & SECURITY INC as NOT RENEWED (expired 08/31/2023).",
+        "Sure Lock & Key: multi-state company using an 855 toll-free number.",
+        "Chicago Lock and Key (5145 N Lincoln Ave): generic gmail contact and no license match found.",
+        "Chicago Key Shop, LockRite Locksmith: no license match found in Illinois open data; not needed to reach four.",
+        "A-Aabbitt 24 Hour Locksmith: no street address on its own site, and license #191000765 it prints shows NOT RENEWED (expired 09/30/2020) in Illinois open data."
+      ]
+    },
+    {
+      "city": "New York City", "state": "NY", "slug": "emergency-locksmith-new-york-city-ny", "license_jurisdiction": "NYC",
+      "listings": [
+        {
+          "name": "Sunny Locksmith",
+          "address": "130 7th Ave S, New York, NY",
+          "address_note": "Greenwich Village storefront; ZIP code not shown on the site.",
+          "phone": "917-495-1990",
+          "website": "https://sunnylocksmithny.com/",
+          "hours_and_emergency": "Available 24/7 across NYC; answers 24/7 for lockouts, lock changes, car keys and commercial door hardware.",
+          "services": ["lockouts", "lock changes", "car keys", "commercial door hardware"],
+          "license": {"number": "2096389-DCA", "status": "verified_official", "detail": "NYC Open Data Issued Licenses: 2096389-DCA, Locksmith, Active, expires 2027-05-31, licensee name 'Ohad Rami', ZIP 10016. Individual licensee; the dataset does not show the business name.", "lookup": "https://data.cityofnewyork.us/resource/w7w3-xahh.json"},
+          "sources": ["https://sunnylocksmithny.com/", "https://data.cityofnewyork.us/resource/w7w3-xahh.json"]
+        },
+        {
+          "name": "Golden Key Locksmith NYC",
+          "address": "328 Columbus Ave, New York, NY 10023",
+          "phone": "(212) 204-1655",
+          "website": "https://www.nygkey.com/locksmith-manhattan/",
+          "hours_and_emergency": "Showroom Mon-Fri 8:30am-5pm; emergency service 24/7. At this storefront since 1984.",
+          "services": ["apartment lockouts", "commercial", "rekeying", "emergency service"],
+          "license": {"number": "2065742-DCA", "status": "verified_official", "detail": "NYC Open Data Issued Licenses: 2065742-DCA, Locksmith, Active, expires 2027-05-31, licensee name 'STEVEN MARK GRUNSTEIN', ZIP 10023 (matches the shop ZIP). Individual licensee; the dataset does not show the business name. Site also states ALOA member #108034 (not checked with ALOA).", "lookup": "https://data.cityofnewyork.us/resource/w7w3-xahh.json"},
+          "sources": ["https://www.nygkey.com/locksmith-manhattan/", "https://data.cityofnewyork.us/resource/w7w3-xahh.json"]
+        },
+        {
+          "name": "Rainbow Locksmith NY",
+          "address": "338 E 65th St, New York, NY 10065",
+          "phone": "646-793-3802",
+          "website": "https://rainbowlocksmithny.com/",
+          "hours_and_emergency": "Site says it answers 24 hours a day, 7 days a week. Family-run, Upper East Side, since 1983.",
+          "services": ["home lockouts", "commercial", "storefront lockouts"],
+          "license": {"number": null, "status": "not_listed_on_site", "detail": "Site says DCWP-licensed but shows no number. NYC Open Data lists locksmith licenses by individual name, so it could not be matched to this business."},
+          "sources": ["https://rainbowlocksmithny.com/"]
+        },
+        {
+          "name": "ALO Locksmith",
+          "address": "236 W 40th St, New York, NY 10018",
+          "phone": "(646) 583-3320",
+          "website": "https://alolocksmithmanhattan.com/",
+          "hours_and_emergency": "Manhattan locksmith working as a 24 hour locksmith, nights and weekends included; someone at the Midtown shop picks up 24/7.",
+          "services": ["lockouts", "rekeying", "lock changes", "commercial", "cars"],
+          "license": {"number": null, "status": "not_listed_on_site", "detail": "No license number found on the homepage."},
+          "sources": ["https://alolocksmithmanhattan.com/"]
+        },
+        {
+          "name": "Lenny Locksmith",
+          "address": "210 E 121st St, New York, NY 10035",
+          "phone": "347-929-9770",
+          "website": "https://lennylocksmithny.com/",
+          "hours_and_emergency": "24/7 dispatch across NYC; residential, commercial and automotive; storefront in East Harlem. Locally owned since 2023.",
+          "services": ["residential", "commercial", "automotive", "emergency lockouts"],
+          "license": {"number": null, "status": "not_listed_on_site", "detail": "No license number found on the homepage."},
+          "sources": ["https://lennylocksmithny.com/"]
+        }
+      ],
+      "excluded": []
+    }
+  ]
+}
