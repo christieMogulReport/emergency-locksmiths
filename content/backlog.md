@@ -36,7 +36,7 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 31a. Emergency locksmith in Austin, TX (`emergency-locksmith-austin-tx`) — listings: `content/verified-listings/cities.json` → Austin (4 verified)
 - [x] 31b. Emergency locksmith in Houston, TX (`emergency-locksmith-houston-tx`) — listings: `content/verified-listings/cities.json` → Houston (4 verified)
 - [x] 31c. Emergency locksmith in Los Angeles, CA (`emergency-locksmith-los-angeles-ca`) — listings: `content/verified-listings/cities.json` → Los Angeles (5 verified)
-- [ ] 31d. Emergency locksmith in Chicago, IL (`emergency-locksmith-chicago-il`) — listings: `content/verified-listings/cities.json` → Chicago (4 verified)
+- [x] 31d. Emergency locksmith in Chicago, IL (`emergency-locksmith-chicago-il`) — listings: `content/verified-listings/cities.json` → Chicago (4 verified)
 - [ ] 31e. Emergency locksmith in New York City, NY (`emergency-locksmith-new-york-city-ny`) — listings: `content/verified-listings/cities.json` → New York City (5 verified)
 
 **City pages (item 31): repeatable structure.** Verified local locksmiths for the first five cities are saved in `content/verified-listings/cities.json` (see `content/verified-listings/README.md`), checked 2026-12-18. Build one city page per night, in the order below. Each city page uses the same structure:
