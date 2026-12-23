@@ -5,17 +5,49 @@
     "Hours and 24/7 claims are what the business states on its own site. Call to confirm availability before relying on it.",
     "license.status values: verified_official = matched in an official government open-data dataset (dataset URL given); self_reported_on_site = license number printed on the business's own site, not checked against the official lookup; not_listed_on_site = no license number found on the business's site.",
     "No listing is an endorsement, and no listing is paid or affiliate. Re-check each business's site and license before publishing or refreshing a city page.",
-    "These files are source data only; build.py builds pages only from content/pages/*.md."
+    "These files are source data only; build.py builds pages only from content/pages/*.md.",
+    "Batch 2 (Dallas, San Antonio, Phoenix, Philadelphia, San Diego) was checked on 2026-12-22; each batch 2 city carries its own verified_on date. Batch 1 cities keep their 2026-12-18 checks."
   ],
   "license_lookups": {
-    "TX": {"agency": "Texas Department of Public Safety, Private Security Program", "lookup_url": "https://tops.portal.texas.gov/psp-self-service/search", "automated_check": "Not completed: TOPS is an interactive JavaScript app and no Texas open-data dataset of private security/locksmith licenses was found. All Texas license numbers below are self-reported or not listed."},
-    "CA": {"agency": "California Bureau of Security and Investigative Services (BSIS), via DCA License Search", "lookup_url": "https://search.dca.ca.gov/", "automated_check": "Not completed: two automated form submissions to search.dca.ca.gov/results were redirected/returned 404. All California license numbers below are self-reported or not listed."},
-    "IL": {"agency": "Illinois Department of Financial and Professional Regulation (IDFPR)", "lookup_url": "https://idfpr.illinois.gov/checklicense.html", "open_data_url": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json", "automated_check": "Checked against the State of Illinois Professional Licensing open dataset (illinois-edp.data.socrata.com, dataset pzzh-kp68) on 2026-12-18."},
-    "NYC": {"agency": "NYC Department of Consumer and Worker Protection (DCWP)", "lookup_url": "https://a866-dcwpbp.nyc.gov/search", "open_data_url": "https://data.cityofnewyork.us/resource/w7w3-xahh.json", "automated_check": "Checked against NYC Open Data 'Issued Licenses' (w7w3-xahh; dataset last updated 2026-11-27) on 2026-12-18. DCWP locksmith licenses in this dataset are listed under individual licensees' names."}
+    "TX": {
+      "agency": "Texas Department of Public Safety, Private Security Program",
+      "lookup_url": "https://tops.portal.texas.gov/psp-self-service/search",
+      "automated_check": "Not completed: TOPS is an interactive JavaScript app and no Texas open-data dataset of private security/locksmith licenses was found. All Texas license numbers below are self-reported or not listed. Re-checked 2026-12-22: data.texas.gov searches for 'locksmith' and 'private security' returned no license dataset."
+    },
+    "CA": {
+      "agency": "California Bureau of Security and Investigative Services (BSIS), via DCA License Search",
+      "lookup_url": "https://search.dca.ca.gov/",
+      "automated_check": "Not completed: two automated form submissions to search.dca.ca.gov/results were redirected/returned 404. All California license numbers below are self-reported or not listed. Re-checked 2026-12-22: data.ca.gov searches for 'locksmith' and DCA licenses found no BSIS license dataset; the DCA search itself was not retried."
+    },
+    "IL": {
+      "agency": "Illinois Department of Financial and Professional Regulation (IDFPR)",
+      "lookup_url": "https://idfpr.illinois.gov/checklicense.html",
+      "open_data_url": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json",
+      "automated_check": "Checked against the State of Illinois Professional Licensing open dataset (illinois-edp.data.socrata.com, dataset pzzh-kp68) on 2026-12-18."
+    },
+    "NYC": {
+      "agency": "NYC Department of Consumer and Worker Protection (DCWP)",
+      "lookup_url": "https://a866-dcwpbp.nyc.gov/search",
+      "open_data_url": "https://data.cityofnewyork.us/resource/w7w3-xahh.json",
+      "automated_check": "Checked against NYC Open Data 'Issued Licenses' (w7w3-xahh; dataset last updated 2026-11-27) on 2026-12-18. DCWP locksmith licenses in this dataset are listed under individual licensees' names."
+    },
+    "AZ": {
+      "agency": "No Arizona locksmith license",
+      "lookup_url": null,
+      "automated_check": "Arizona is not among the 13 states that require locksmith licensing (ALOA advocacy page, as of January 2025: https://www.aloa.org/advocacy). Arizona's Registrar of Contractors (https://roc.az.gov/) licenses contractors, not locksmiths as such. There is no locksmith license to verify, so Arizona listings are recorded as not_listed_on_site with that explanation. Businesses may hold a general city/county business license, which is not a locksmith license."
+    },
+    "PA": {
+      "agency": "No Pennsylvania locksmith license; PA Attorney General Home Improvement Contractor (HIC) registration may apply",
+      "lookup_url": "https://www.attorneygeneral.gov/businesses-and-organizations/home-improvement-contractor-registration/",
+      "automated_check": "Pennsylvania has no locksmith-specific state license (see /locksmith-licensing-by-state/). Locksmiths doing home improvements on private residences totaling at least $5,000 a year must register as home improvement contractors with the Attorney General. Philadelphia requires a general Commercial Activity License for businesses, which is not a locksmith license. HIC registrations were not checked."
+    }
   },
   "cities": [
     {
-      "city": "Austin", "state": "TX", "slug": "emergency-locksmith-austin-tx", "license_jurisdiction": "TX",
+      "city": "Austin",
+      "state": "TX",
+      "slug": "emergency-locksmith-austin-tx",
+      "license_jurisdiction": "TX",
       "listings": [
         {
           "name": "512 Locksmith",
@@ -24,9 +56,21 @@
           "phone": "(512) 777-0021",
           "website": "https://512locksmith.com/",
           "hours_and_emergency": "Dispatch available 24 hours a day, weekends and holidays included; mobile service to cars, homes and businesses across Greater Austin.",
-          "services": ["emergency lockouts", "automotive", "residential", "commercial"],
-          "license": {"number": "B07298601", "status": "self_reported_on_site", "detail": "Site says Texas DPS lists 512 LOCKSMITH with an active Class B locksmith license, number B07298601."},
-          "sources": ["https://512locksmith.com/", "https://512locksmith.com/contact"]
+          "services": [
+            "emergency lockouts",
+            "automotive",
+            "residential",
+            "commercial"
+          ],
+          "license": {
+            "number": "B07298601",
+            "status": "self_reported_on_site",
+            "detail": "Site says Texas DPS lists 512 LOCKSMITH with an active Class B locksmith license, number B07298601."
+          },
+          "sources": [
+            "https://512locksmith.com/",
+            "https://512locksmith.com/contact"
+          ]
         },
         {
           "name": "Lock Solid TX",
@@ -34,9 +78,19 @@
           "phone": "(512) 659-0774",
           "website": "https://locksolidtx.com/",
           "hours_and_emergency": "Mobile locksmith; site says it offers quick response times 24 hours a day, 7 days a week, and 24-hour fast response emergency service.",
-          "services": ["automotive", "residential", "commercial"],
-          "license": {"number": "B07290301", "status": "self_reported_on_site", "detail": "Site footer shows L.N.# B07290301."},
-          "sources": ["https://locksolidtx.com/"]
+          "services": [
+            "automotive",
+            "residential",
+            "commercial"
+          ],
+          "license": {
+            "number": "B07290301",
+            "status": "self_reported_on_site",
+            "detail": "Site footer shows L.N.# B07290301."
+          },
+          "sources": [
+            "https://locksolidtx.com/"
+          ]
         },
         {
           "name": "iLocks Service",
@@ -44,9 +98,22 @@
           "phone": "(512) 955-8480",
           "website": "https://ilocksservice.com/",
           "hours_and_emergency": "Store hours 9am-5pm; mobile service 24/7; contact page says service hours 'ALWAYS OPEN 24/7'.",
-          "services": ["emergency lockouts", "automotive", "residential", "commercial"],
-          "license": {"number": null, "status": "not_listed_on_site", "detail": "No license number was visible in the homepage, services or contact page text fetched on 2026-12-18 (a search-result snapshot showed 'Lic. #B28581701', but it could not be confirmed on the live page)."},
-          "sources": ["https://ilocksservice.com/", "https://ilocksservice.com/services/", "https://ilocksservice.com/contact/"]
+          "services": [
+            "emergency lockouts",
+            "automotive",
+            "residential",
+            "commercial"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "No license number was visible in the homepage, services or contact page text fetched on 2026-12-18 (a search-result snapshot showed 'Lic. #B28581701', but it could not be confirmed on the live page)."
+          },
+          "sources": [
+            "https://ilocksservice.com/",
+            "https://ilocksservice.com/services/",
+            "https://ilocksservice.com/contact/"
+          ]
         },
         {
           "name": "South Austin Locksmith",
@@ -54,9 +121,20 @@
           "phone": "(512) 777-0915",
           "website": "https://south-austin-locksmith.com/",
           "hours_and_emergency": "Mobile locksmiths for home, business or vehicle; site says 'Call 24/7 for urgent help.'",
-          "services": ["emergency lockouts", "home locks", "car keys", "business locks"],
-          "license": {"number": null, "status": "not_listed_on_site", "detail": "No license number found on the homepage."},
-          "sources": ["https://south-austin-locksmith.com/"]
+          "services": [
+            "emergency lockouts",
+            "home locks",
+            "car keys",
+            "business locks"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "No license number found on the homepage."
+          },
+          "sources": [
+            "https://south-austin-locksmith.com/"
+          ]
         }
       ],
       "excluded": [
@@ -70,7 +148,10 @@
       ]
     },
     {
-      "city": "Houston", "state": "TX", "slug": "emergency-locksmith-houston-tx", "license_jurisdiction": "TX",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "emergency-locksmith-houston-tx",
+      "license_jurisdiction": "TX",
       "listings": [
         {
           "name": "Houston 247 Locksmiths",
@@ -79,9 +160,20 @@
           "phone": "(832) 978-9200",
           "website": "https://houston247locksmiths.com/",
           "hours_and_emergency": "Open 24 hours, 7 days a week; 24/7 emergency locksmith for car keys, lockouts, rekeying and commercial work.",
-          "services": ["car keys", "lockouts", "rekeying", "commercial"],
-          "license": {"number": "B28695601", "status": "self_reported_on_site", "detail": "Site says licensed in Texas, DPS B28695601."},
-          "sources": ["https://houston247locksmiths.com/"]
+          "services": [
+            "car keys",
+            "lockouts",
+            "rekeying",
+            "commercial"
+          ],
+          "license": {
+            "number": "B28695601",
+            "status": "self_reported_on_site",
+            "detail": "Site says licensed in Texas, DPS B28695601."
+          },
+          "sources": [
+            "https://houston247locksmiths.com/"
+          ]
         },
         {
           "name": "Alamo Key & Lock",
@@ -89,9 +181,20 @@
           "phone": "(713) 688-3887",
           "website": "https://alamokeyandlock.com/",
           "hours_and_emergency": "Site says emergency locksmith professionals are available 24 hours a day, 7 days a week, for house and car lockouts.",
-          "services": ["residential", "commercial", "automotive", "access control"],
-          "license": {"number": "B17986", "status": "self_reported_on_site", "detail": "Site says 'Our locksmith license is #B17986' from the Texas Department of Public Safety (printed in a shorter format than the other Texas numbers)."},
-          "sources": ["https://alamokeyandlock.com/"]
+          "services": [
+            "residential",
+            "commercial",
+            "automotive",
+            "access control"
+          ],
+          "license": {
+            "number": "B17986",
+            "status": "self_reported_on_site",
+            "detail": "Site says 'Our locksmith license is #B17986' from the Texas Department of Public Safety (printed in a shorter format than the other Texas numbers)."
+          },
+          "sources": [
+            "https://alamokeyandlock.com/"
+          ]
         },
         {
           "name": "Airborne Locksmith",
@@ -99,9 +202,20 @@
           "phone": "(713) 955-5554",
           "website": "https://airbornelocksmiths.com/",
           "hours_and_emergency": "Houston store open 7 AM-9 PM daily; site says Houston locksmith service runs 24/7 by phone, including emergency lockouts.",
-          "services": ["residential", "commercial", "emergency lockouts", "safes"],
-          "license": {"number": "B11650201", "status": "self_reported_on_site", "detail": "Site says licensed, license B11650201."},
-          "sources": ["https://airbornelocksmiths.com/"]
+          "services": [
+            "residential",
+            "commercial",
+            "emergency lockouts",
+            "safes"
+          ],
+          "license": {
+            "number": "B11650201",
+            "status": "self_reported_on_site",
+            "detail": "Site says licensed, license B11650201."
+          },
+          "sources": [
+            "https://airbornelocksmiths.com/"
+          ]
         },
         {
           "name": "Howard Safe & Lock",
@@ -109,9 +223,20 @@
           "phone": "713-869-0581",
           "website": "https://howardsafeandlock.com/",
           "hours_and_emergency": "Site lists '24/7 Hour Emergency Locksmith' and says its emergency locksmith team is available around the clock.",
-          "services": ["residential", "commercial", "automotive", "safes"],
-          "license": {"number": "B04126601", "status": "self_reported_on_site", "detail": "Site shows License #: B04126601."},
-          "sources": ["https://howardsafeandlock.com/"]
+          "services": [
+            "residential",
+            "commercial",
+            "automotive",
+            "safes"
+          ],
+          "license": {
+            "number": "B04126601",
+            "status": "self_reported_on_site",
+            "detail": "Site shows License #: B04126601."
+          },
+          "sources": [
+            "https://howardsafeandlock.com/"
+          ]
         }
       ],
       "excluded": [
@@ -122,7 +247,10 @@
       ]
     },
     {
-      "city": "Los Angeles", "state": "CA", "slug": "emergency-locksmith-los-angeles-ca", "license_jurisdiction": "CA",
+      "city": "Los Angeles",
+      "state": "CA",
+      "slug": "emergency-locksmith-los-angeles-ca",
+      "license_jurisdiction": "CA",
       "listings": [
         {
           "name": "A.S.A.P. Lock & Key",
@@ -130,9 +258,20 @@
           "phone": "(310) 641-2839",
           "website": "https://www.asaplockla.com/",
           "hours_and_emergency": "Contact page lists store hours as '24 Hours Emergency Service'; site says it provides 24/7 mobile emergency locksmith services. Family-owned, serving LA since 1984.",
-          "services": ["residential", "commercial", "automotive"],
-          "license": {"number": "LCO 2746", "status": "self_reported_on_site", "detail": "Contact page shows Certification #: LCO 2746."},
-          "sources": ["https://www.asaplockla.com/", "https://www.asaplockla.com/contact-24-7-locksmith"]
+          "services": [
+            "residential",
+            "commercial",
+            "automotive"
+          ],
+          "license": {
+            "number": "LCO 2746",
+            "status": "self_reported_on_site",
+            "detail": "Contact page shows Certification #: LCO 2746."
+          },
+          "sources": [
+            "https://www.asaplockla.com/",
+            "https://www.asaplockla.com/contact-24-7-locksmith"
+          ]
         },
         {
           "name": "Lockangeles LA",
@@ -140,9 +279,20 @@
           "phone": "(310) 997-6304",
           "website": "https://lockangelesla.com/",
           "hours_and_emergency": "Open 24 hours, 7 days; mobile locksmith for car keys, lockouts, home and business locks.",
-          "services": ["car keys", "lockouts", "home", "business"],
-          "license": {"number": "7079", "status": "self_reported_on_site", "detail": "Site shows 'CA Lic. #7079' (no LCO prefix shown)."},
-          "sources": ["https://lockangelesla.com/"]
+          "services": [
+            "car keys",
+            "lockouts",
+            "home",
+            "business"
+          ],
+          "license": {
+            "number": "7079",
+            "status": "self_reported_on_site",
+            "detail": "Site shows 'CA Lic. #7079' (no LCO prefix shown)."
+          },
+          "sources": [
+            "https://lockangelesla.com/"
+          ]
         },
         {
           "name": "Westpoint Locksmith",
@@ -150,9 +300,19 @@
           "phone": "(310) 295-4040",
           "website": "https://westpointlocksmith.com/",
           "hours_and_emergency": "Open 24 hours, 7 days a week; site says it answers the phone 24/7. Family-owned.",
-          "services": ["residential", "commercial", "automotive"],
-          "license": {"number": null, "status": "not_listed_on_site", "detail": "Site says it and its technicians are licensed and registered with BSIS, but shows no license number."},
-          "sources": ["https://westpointlocksmith.com/"]
+          "services": [
+            "residential",
+            "commercial",
+            "automotive"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Site says it and its technicians are licensed and registered with BSIS, but shows no license number."
+          },
+          "sources": [
+            "https://westpointlocksmith.com/"
+          ]
         },
         {
           "name": "Noble Locksmith Los Angeles",
@@ -161,9 +321,20 @@
           "phone": "213-955-7687",
           "website": "https://noblelocksmithla.com/",
           "hours_and_emergency": "Hours listed as Mon-Sun: 24 Hour Emergency Mobile Service.",
-          "services": ["residential", "commercial", "automotive", "emergency lockouts"],
-          "license": {"number": "LCO-8228", "status": "self_reported_on_site", "detail": "Site HTML shows 'CA Locksmith License #LCO-8228'."},
-          "sources": ["https://noblelocksmithla.com/"]
+          "services": [
+            "residential",
+            "commercial",
+            "automotive",
+            "emergency lockouts"
+          ],
+          "license": {
+            "number": "LCO-8228",
+            "status": "self_reported_on_site",
+            "detail": "Site HTML shows 'CA Locksmith License #LCO-8228'."
+          },
+          "sources": [
+            "https://noblelocksmithla.com/"
+          ]
         },
         {
           "name": "LLA Services Inc",
@@ -172,9 +343,21 @@
           "phone": "(323) 426-4720",
           "website": "https://247llaservicesinc.com/",
           "hours_and_emergency": "Open 24 hours, 7 days a week, nights, weekends and holidays included; mobile service for homes, businesses and cars.",
-          "services": ["lock changes", "rekeys", "commercial door hardware", "lockouts", "car keys"],
-          "license": {"number": "LCO 6644", "status": "self_reported_on_site", "detail": "Site says Locksmith Company license LCO 6644, issued to LLA Services Inc."},
-          "sources": ["https://247llaservicesinc.com/"]
+          "services": [
+            "lock changes",
+            "rekeys",
+            "commercial door hardware",
+            "lockouts",
+            "car keys"
+          ],
+          "license": {
+            "number": "LCO 6644",
+            "status": "self_reported_on_site",
+            "detail": "Site says Locksmith Company license LCO 6644, issued to LLA Services Inc."
+          },
+          "sources": [
+            "https://247llaservicesinc.com/"
+          ]
         }
       ],
       "excluded": [
@@ -184,7 +367,10 @@
       ]
     },
     {
-      "city": "Chicago", "state": "IL", "slug": "emergency-locksmith-chicago-il", "license_jurisdiction": "IL",
+      "city": "Chicago",
+      "state": "IL",
+      "slug": "emergency-locksmith-chicago-il",
+      "license_jurisdiction": "IL",
       "listings": [
         {
           "name": "Omega Locksmith",
@@ -192,9 +378,22 @@
           "phone": "(773) 277-5625",
           "website": "https://www.omegalocksmith.com/",
           "hours_and_emergency": "Shop hours Monday-Sunday 9 AM-7 PM; mobile emergency service 24/7. Family-operated since 2006.",
-          "services": ["automotive", "commercial", "residential", "emergency lockouts"],
-          "license": {"number": "191-000821", "status": "verified_official", "detail": "Illinois open data: LICENSED LOCKSMITH 191000821, ACTIVE, JOSE M HERNANDEZ JR, businessdba OMEGA LOCKS, expiration 05/31/2029. Site names owner Jose M. Hernandez Jr. and license #191-000821.", "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"},
-          "sources": ["https://www.omegalocksmith.com/", "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"]
+          "services": [
+            "automotive",
+            "commercial",
+            "residential",
+            "emergency lockouts"
+          ],
+          "license": {
+            "number": "191-000821",
+            "status": "verified_official",
+            "detail": "Illinois open data: LICENSED LOCKSMITH 191000821, ACTIVE, JOSE M HERNANDEZ JR, businessdba OMEGA LOCKS, expiration 05/31/2029. Site names owner Jose M. Hernandez Jr. and license #191-000821.",
+            "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"
+          },
+          "sources": [
+            "https://www.omegalocksmith.com/",
+            "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"
+          ]
         },
         {
           "name": "Nonstop Locksmith",
@@ -203,9 +402,23 @@
           "phone": "312-929-2230",
           "website": "https://nonstoplocksmith.com/",
           "hours_and_emergency": "Site says it provides locksmith services 24/7, with 24 hour emergency locksmith service. Store counters have daytime hours (Madison: Mon-Sat 9am-5pm).",
-          "services": ["emergency lockouts", "automotive lockouts", "residential", "commercial", "high security"],
-          "license": {"number": "192000278", "status": "verified_official", "detail": "Illinois open data: LICENSED LOCKSMITH AGENCY 192000278, NON-STOP LOCKSMITH INC (DBA ET LOCKSMITH & SECURITY), ACTIVE, expiration 08/31/2029. A branch-office license 193000025 at the 60607 address shows NOT RENEWED (expired 08/31/2026). No license number on the site.", "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"},
-          "sources": ["https://nonstoplocksmith.com/", "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"]
+          "services": [
+            "emergency lockouts",
+            "automotive lockouts",
+            "residential",
+            "commercial",
+            "high security"
+          ],
+          "license": {
+            "number": "192000278",
+            "status": "verified_official",
+            "detail": "Illinois open data: LICENSED LOCKSMITH AGENCY 192000278, NON-STOP LOCKSMITH INC (DBA ET LOCKSMITH & SECURITY), ACTIVE, expiration 08/31/2029. A branch-office license 193000025 at the 60607 address shows NOT RENEWED (expired 08/31/2026). No license number on the site.",
+            "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"
+          },
+          "sources": [
+            "https://nonstoplocksmith.com/",
+            "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"
+          ]
         },
         {
           "name": "The Professional Locksmith",
@@ -214,9 +427,22 @@
           "phone": "(312) 796-0901",
           "website": "https://www.theprolock.com/",
           "hours_and_emergency": "Site title reads '24/7 Emergency Locksmith'; residential, commercial and car locksmith services. 24/7 is stated only in the page title, so confirm by phone.",
-          "services": ["residential", "commercial", "car"],
-          "license": {"number": "192000311", "status": "verified_official", "detail": "Illinois open data: LICENSED LOCKSMITH AGENCY 192000311, THE PROFESSIONAL LOCKSMITH INC, ACTIVE, Chicago 60618, expiration 08/31/2029. No license number on the site.", "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"},
-          "sources": ["https://www.theprolock.com/", "https://www.theprolock.com/contact", "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"]
+          "services": [
+            "residential",
+            "commercial",
+            "car"
+          ],
+          "license": {
+            "number": "192000311",
+            "status": "verified_official",
+            "detail": "Illinois open data: LICENSED LOCKSMITH AGENCY 192000311, THE PROFESSIONAL LOCKSMITH INC, ACTIVE, Chicago 60618, expiration 08/31/2029. No license number on the site.",
+            "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"
+          },
+          "sources": [
+            "https://www.theprolock.com/",
+            "https://www.theprolock.com/contact",
+            "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"
+          ]
         },
         {
           "name": "Secure Locks",
@@ -226,9 +452,23 @@
           "phone_note": "Site lists several numbers, including toll-free +1 (844) 878-8667 and +1 (312) 584-4883.",
           "website": "https://securelocks.net/chicago-il/",
           "hours_and_emergency": "Site says 24/7 emergency service in Chicago for vehicle, home or office lockouts.",
-          "services": ["automotive", "residential", "commercial", "lockouts"],
-          "license": {"number": "192000322", "status": "verified_official", "detail": "Illinois open data: LICENSED LOCKSMITH AGENCY 192000322, SECURE LOCKS INC, ACTIVE, Wheeling 60090, expiration 08/31/2029. Name match only; the licensed address is in Wheeling. No license number on the site.", "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"},
-          "sources": ["https://securelocks.net/chicago-il/", "https://securelocks.net/lockout-service/", "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"]
+          "services": [
+            "automotive",
+            "residential",
+            "commercial",
+            "lockouts"
+          ],
+          "license": {
+            "number": "192000322",
+            "status": "verified_official",
+            "detail": "Illinois open data: LICENSED LOCKSMITH AGENCY 192000322, SECURE LOCKS INC, ACTIVE, Wheeling 60090, expiration 08/31/2029. Name match only; the licensed address is in Wheeling. No license number on the site.",
+            "lookup": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"
+          },
+          "sources": [
+            "https://securelocks.net/chicago-il/",
+            "https://securelocks.net/lockout-service/",
+            "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json"
+          ]
         }
       ],
       "excluded": [
@@ -240,7 +480,10 @@
       ]
     },
     {
-      "city": "New York City", "state": "NY", "slug": "emergency-locksmith-new-york-city-ny", "license_jurisdiction": "NYC",
+      "city": "New York City",
+      "state": "NY",
+      "slug": "emergency-locksmith-new-york-city-ny",
+      "license_jurisdiction": "NYC",
       "listings": [
         {
           "name": "Sunny Locksmith",
@@ -249,9 +492,22 @@
           "phone": "917-495-1990",
           "website": "https://sunnylocksmithny.com/",
           "hours_and_emergency": "Available 24/7 across NYC; answers 24/7 for lockouts, lock changes, car keys and commercial door hardware.",
-          "services": ["lockouts", "lock changes", "car keys", "commercial door hardware"],
-          "license": {"number": "2096389-DCA", "status": "verified_official", "detail": "NYC Open Data Issued Licenses: 2096389-DCA, Locksmith, Active, expires 2027-05-31, licensee name 'Ohad Rami', ZIP 10016. Individual licensee; the dataset does not show the business name.", "lookup": "https://data.cityofnewyork.us/resource/w7w3-xahh.json"},
-          "sources": ["https://sunnylocksmithny.com/", "https://data.cityofnewyork.us/resource/w7w3-xahh.json"]
+          "services": [
+            "lockouts",
+            "lock changes",
+            "car keys",
+            "commercial door hardware"
+          ],
+          "license": {
+            "number": "2096389-DCA",
+            "status": "verified_official",
+            "detail": "NYC Open Data Issued Licenses: 2096389-DCA, Locksmith, Active, expires 2027-05-31, licensee name 'Ohad Rami', ZIP 10016. Individual licensee; the dataset does not show the business name.",
+            "lookup": "https://data.cityofnewyork.us/resource/w7w3-xahh.json"
+          },
+          "sources": [
+            "https://sunnylocksmithny.com/",
+            "https://data.cityofnewyork.us/resource/w7w3-xahh.json"
+          ]
         },
         {
           "name": "Golden Key Locksmith NYC",
@@ -259,9 +515,22 @@
           "phone": "(212) 204-1655",
           "website": "https://www.nygkey.com/locksmith-manhattan/",
           "hours_and_emergency": "Showroom Mon-Fri 8:30am-5pm; emergency service 24/7. At this storefront since 1984.",
-          "services": ["apartment lockouts", "commercial", "rekeying", "emergency service"],
-          "license": {"number": "2065742-DCA", "status": "verified_official", "detail": "NYC Open Data Issued Licenses: 2065742-DCA, Locksmith, Active, expires 2027-05-31, licensee name 'STEVEN MARK GRUNSTEIN', ZIP 10023 (matches the shop ZIP). Individual licensee; the dataset does not show the business name. Site also states ALOA member #108034 (not checked with ALOA).", "lookup": "https://data.cityofnewyork.us/resource/w7w3-xahh.json"},
-          "sources": ["https://www.nygkey.com/locksmith-manhattan/", "https://data.cityofnewyork.us/resource/w7w3-xahh.json"]
+          "services": [
+            "apartment lockouts",
+            "commercial",
+            "rekeying",
+            "emergency service"
+          ],
+          "license": {
+            "number": "2065742-DCA",
+            "status": "verified_official",
+            "detail": "NYC Open Data Issued Licenses: 2065742-DCA, Locksmith, Active, expires 2027-05-31, licensee name 'STEVEN MARK GRUNSTEIN', ZIP 10023 (matches the shop ZIP). Individual licensee; the dataset does not show the business name. Site also states ALOA member #108034 (not checked with ALOA).",
+            "lookup": "https://data.cityofnewyork.us/resource/w7w3-xahh.json"
+          },
+          "sources": [
+            "https://www.nygkey.com/locksmith-manhattan/",
+            "https://data.cityofnewyork.us/resource/w7w3-xahh.json"
+          ]
         },
         {
           "name": "Rainbow Locksmith NY",
@@ -269,9 +538,19 @@
           "phone": "646-793-3802",
           "website": "https://rainbowlocksmithny.com/",
           "hours_and_emergency": "Site says it answers 24 hours a day, 7 days a week. Family-run, Upper East Side, since 1983.",
-          "services": ["home lockouts", "commercial", "storefront lockouts"],
-          "license": {"number": null, "status": "not_listed_on_site", "detail": "Site says DCWP-licensed but shows no number. NYC Open Data lists locksmith licenses by individual name, so it could not be matched to this business."},
-          "sources": ["https://rainbowlocksmithny.com/"]
+          "services": [
+            "home lockouts",
+            "commercial",
+            "storefront lockouts"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Site says DCWP-licensed but shows no number. NYC Open Data lists locksmith licenses by individual name, so it could not be matched to this business."
+          },
+          "sources": [
+            "https://rainbowlocksmithny.com/"
+          ]
         },
         {
           "name": "ALO Locksmith",
@@ -279,9 +558,21 @@
           "phone": "(646) 583-3320",
           "website": "https://alolocksmithmanhattan.com/",
           "hours_and_emergency": "Manhattan locksmith working as a 24 hour locksmith, nights and weekends included; someone at the Midtown shop picks up 24/7.",
-          "services": ["lockouts", "rekeying", "lock changes", "commercial", "cars"],
-          "license": {"number": null, "status": "not_listed_on_site", "detail": "No license number found on the homepage."},
-          "sources": ["https://alolocksmithmanhattan.com/"]
+          "services": [
+            "lockouts",
+            "rekeying",
+            "lock changes",
+            "commercial",
+            "cars"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "No license number found on the homepage."
+          },
+          "sources": [
+            "https://alolocksmithmanhattan.com/"
+          ]
         },
         {
           "name": "Lenny Locksmith",
@@ -289,12 +580,515 @@
           "phone": "347-929-9770",
           "website": "https://lennylocksmithny.com/",
           "hours_and_emergency": "24/7 dispatch across NYC; residential, commercial and automotive; storefront in East Harlem. Locally owned since 2023.",
-          "services": ["residential", "commercial", "automotive", "emergency lockouts"],
-          "license": {"number": null, "status": "not_listed_on_site", "detail": "No license number found on the homepage."},
-          "sources": ["https://lennylocksmithny.com/"]
+          "services": [
+            "residential",
+            "commercial",
+            "automotive",
+            "emergency lockouts"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "No license number found on the homepage."
+          },
+          "sources": [
+            "https://lennylocksmithny.com/"
+          ]
         }
       ],
       "excluded": []
+    },
+    {
+      "city": "Dallas",
+      "state": "TX",
+      "slug": "emergency-locksmith-dallas-tx",
+      "license_jurisdiction": "TX",
+      "verified_on": "2026-12-22",
+      "listings": [
+        {
+          "name": "Locksmith Republic",
+          "address": "13440 T I Blvd Unit 4A, Dallas, TX",
+          "address_note": "ZIP code not shown on the pages fetched.",
+          "phone": "(469) 798-8942",
+          "website": "https://www.locksmithrepublic.com/",
+          "hours_and_emergency": "Phones answered 24/7; site says it takes calls 24 hours a day, every day of the year. 24 hour mobile locksmith for car lockouts, car keys, house lockouts, rekeys and business locks. Family owned by twin brothers; Dallas shop opened May 2025.",
+          "services": [
+            "car lockouts",
+            "car keys",
+            "house lockouts",
+            "rekeys",
+            "business locks"
+          ],
+          "license": {
+            "number": "B30871301",
+            "status": "self_reported_on_site",
+            "detail": "Site says Texas DPS locksmith company license B30871301; Locksmith Republic is the DBA of Automotive Key Services LLC."
+          },
+          "sources": [
+            "https://www.locksmithrepublic.com/",
+            "https://www.locksmithrepublic.com/emergency-locksmith"
+          ]
+        },
+        {
+          "name": "A to Z Locksmith",
+          "address": "8035 E R L Thornton Fwy Ste 240, Dallas TX 75228",
+          "phone": "(469) 750-0855",
+          "website": "https://atoz-locksmith.com/locksmith-dallas-tx/",
+          "hours_and_emergency": "Site says 'We Answer 24/7' and sends a licensed mobile locksmith across Dallas. Mobile only; office on I-30 in East Dallas. Opened 2019.",
+          "services": [
+            "residential",
+            "commercial",
+            "automotive",
+            "car key replacement",
+            "home lockouts"
+          ],
+          "license": {
+            "number": "B13766901",
+            "status": "self_reported_on_site",
+            "detail": "Site says licensed by the Texas DPS Private Security Program, License #B13766901."
+          },
+          "sources": [
+            "https://atoz-locksmith.com/locksmith-dallas-tx/"
+          ]
+        },
+        {
+          "name": "Prime Dallas Locksmith",
+          "address": "9304 Forest Ln Suite 141, Dallas, TX 75243",
+          "phone": "(972) 962-9955",
+          "website": "https://primedallaslocksmith.com/",
+          "hours_and_emergency": "Site says open 24 hours, including weekends and holidays; emergency, residential, commercial and automotive locksmith work. Based off Forest Ln in North Dallas.",
+          "services": [
+            "emergency lockouts",
+            "residential",
+            "commercial",
+            "automotive"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "No license number found on the homepage."
+          },
+          "sources": [
+            "https://primedallaslocksmith.com/"
+          ]
+        },
+        {
+          "name": "MyKey Locksmith",
+          "address": "2351 W Northwest Hwy Ste 3143, Dallas, TX 75220",
+          "address_note": "Listed as headquarters; the site also mentions Plano and Coppell offices. The high suite number may be a mailbox or virtual office, which was not checked.",
+          "phone": "(214) 888-8755",
+          "website": "https://mykeytx.com/",
+          "hours_and_emergency": "24/7 emergency locksmith services in Dallas-Fort Worth; dispatch answers live 24/7 including holidays. Emergency lockouts, car key replacement, residential and commercial. Family-owned, founded 2010.",
+          "services": [
+            "emergency lockouts",
+            "car key replacement",
+            "residential",
+            "commercial"
+          ],
+          "license": {
+            "number": "B31013001",
+            "status": "self_reported_on_site",
+            "detail": "Site shows TX DPS License #B31013001."
+          },
+          "sources": [
+            "https://mykeytx.com/",
+            "https://mykeytx.com/contact",
+            "https://mykeytx.com/about"
+          ]
+        }
+      ],
+      "excluded": [
+        "Bee's Keys (7711 Inwood Rd): shop hours Mon-Fri 8am-5pm, Sat 10am-1pm; field service during business hours only; after-hours at double rate.",
+        "Local Emergency Locksmith (local-emergencylocksmith.com): address '1910 Pacific Avenue Suite 14190' looks like a mailbox/virtual suite; generic name.",
+        "Guardian Locksmith: says mobile only, no street address published.",
+        "Nine Keys Locksmith: 24/7 but no street address published.",
+        "Dallas Lock & Key (dallaslocknkey.com): 24/7 but no street address published.",
+        "Texas Premier Locksmith: multi-city Texas company using an 866 toll-free number; directory listings show hours ending 10 PM or midnight.",
+        "A-1 Locksmith: address shown is in Celina, TX, not Dallas; no 24-hour claim checked."
+      ]
+    },
+    {
+      "city": "San Antonio",
+      "state": "TX",
+      "slug": "emergency-locksmith-san-antonio-tx",
+      "license_jurisdiction": "TX",
+      "verified_on": "2026-12-22",
+      "listings": [
+        {
+          "name": "Johnson & Sons Locksmith, Inc.",
+          "address": "4910 Rigsby ave, San Antonio, Texas 78222",
+          "address_note": "Website domain is abslock.org; a reviews heading on the page names 'Absolute lock & Safe'.",
+          "phone": "210-648-1484",
+          "website": "https://abslock.org/",
+          "hours_and_emergency": "Site says 'We offer 24/7 Emergency service.' Brick-and-mortar shop plus service vehicles; automotive, commercial, residential. Johnson family in the trade since 1976.",
+          "services": [
+            "automotive",
+            "commercial",
+            "residential",
+            "access control",
+            "safes"
+          ],
+          "license": {
+            "number": "04121301",
+            "status": "self_reported_on_site",
+            "detail": "Site shows 'State Certified Locksmith License No. 04121301' (no B prefix shown)."
+          },
+          "sources": [
+            "https://abslock.org/"
+          ]
+        },
+        {
+          "name": "911 San Antonio Locksmith",
+          "address": "842 Northwest Loop 410, San Antonio, TX 78216",
+          "phone": "210-610-0369",
+          "website": "https://911sanantoniolocksmith.com/",
+          "hours_and_emergency": "Site says 24 hours mobile locksmith service, twenty-four hours a day, seven days a week, 365 days a year, for residential, commercial and car owners.",
+          "services": [
+            "residential",
+            "commercial",
+            "automotive",
+            "lockouts"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "No license number found on the homepage."
+          },
+          "sources": [
+            "https://911sanantoniolocksmith.com/"
+          ]
+        },
+        {
+          "name": "S.A. Locksmith & Security",
+          "address": "11401 West Ave, San Antonio, TX 78213",
+          "address_note": "Caveat: the homepage also contains a generic sentence, 'Looking for a nationwide locksmith service?', which reads like template text. The contact page gives this San Antonio address and says major credit cards are accepted. Confirm by phone.",
+          "phone": "(210) 348-3677",
+          "website": "https://locksmithsanantonio.org/",
+          "hours_and_emergency": "Site says 24/7 service availability and available 24/7 for emergency locksmith services across San Antonio; auto, home, business.",
+          "services": [
+            "automotive",
+            "residential",
+            "commercial",
+            "emergency lockouts",
+            "safes"
+          ],
+          "license": {
+            "number": "B18010",
+            "status": "self_reported_on_site",
+            "detail": "Site says Texas DPS License B18010 (printed in a shorter format than other Texas numbers)."
+          },
+          "sources": [
+            "https://locksmithsanantonio.org/",
+            "https://locksmithsanantonio.org/contact-us/"
+          ]
+        }
+      ],
+      "excluded": [
+        "Alert Lock & Key: says available 24/7, but no street address on its own site (only 'San Antonio, Texas').",
+        "Priest Lock & Key: no street address on its own site; mobile hours Mon-Sat 24 hours, Sunday closed.",
+        "San Antonio Locksmith Inc: sanantoniolocksmithinc.com now shows an unrelated gambling spam page.",
+        "24/7 San Antonio Locksmith (247sanantoniolocksmith.com): lists only 'Dispatch Point: Main Plaza', no street address; directory-style template.",
+        "Lock Safe Services (sanantonio.lock-safe-services.com): city subdomain template listing only 'Dispatch Location' and a ZIP code.",
+        "Las Palmas Key Shop: daytime hours only (Mon-Fri 9-6, Sat 9-3).",
+        "The Key Man Locksmith: mobile hours end 11 PM; closed Saturday.",
+        "iLocks Service San Antonio page: Austin-based company page with no San Antonio street address."
+      ]
+    },
+    {
+      "city": "Phoenix",
+      "state": "AZ",
+      "slug": "emergency-locksmith-phoenix-az",
+      "license_jurisdiction": "AZ",
+      "verified_on": "2026-12-22",
+      "listings": [
+        {
+          "name": "Anderson Lock & Safe",
+          "address": "6146 N 35TH Ave. Phoenix, AZ 85017",
+          "address_note": "Also lists 2316 N 32nd St, Phoenix, AZ 85008 (602-805-6916) and 940 N Alma School Rd, Chandler, AZ 85224 (480-345-6700).",
+          "phone": "602-973-0343",
+          "website": "https://andersonlockandsafe.com/",
+          "hours_and_emergency": "Contact page lists shop hours Mon-Fri 9am-5pm, Sat & Sun closed, and '24 Hour Emergency Service Available'. Mobile locksmith service. Since 1966.",
+          "services": [
+            "mobile locksmith",
+            "24/7 emergency service"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Arizona has no locksmith license; no license number found on the pages fetched."
+          },
+          "sources": [
+            "https://andersonlockandsafe.com/",
+            "https://andersonlockandsafe.com/contact-us/"
+          ]
+        },
+        {
+          "name": "Diamondback Lock & Key",
+          "address": "77 W Chicago St #1, Chandler, AZ 85225",
+          "address_note": "Shop is in downtown Chandler, in the Phoenix metro, not in Phoenix city limits.",
+          "phone": "(602) 388-1201",
+          "website": "https://diamondbacklockandkey.com/",
+          "hours_and_emergency": "Emergency callouts run 24 hours a day, 7 days a week, for house, car and business lockouts across Chandler and the Valley (site says it covers 37 cities across the Phoenix metro).",
+          "services": [
+            "car keys",
+            "rekeying",
+            "lock repair",
+            "lockouts",
+            "commercial"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Arizona has no locksmith license; no license number found on the homepage."
+          },
+          "sources": [
+            "https://diamondbacklockandkey.com/"
+          ]
+        },
+        {
+          "name": "Speedway Locksmith",
+          "address": "1600 W La Jolla Dr, Tempe AZ 85282",
+          "address_note": "Based in Tempe, in the Phoenix metro.",
+          "phone": "(480) 277-7674",
+          "website": "https://speedwaylocksmithaz.com/",
+          "hours_and_emergency": "24/7 mobile locksmith for residential, commercial and auto needs across Tempe and the Phoenix metro; contact page lists hours 'Available 24/7'. Family-owned.",
+          "services": [
+            "residential",
+            "commercial",
+            "auto",
+            "car lockouts",
+            "rekeys"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Arizona has no locksmith license; site says 'Licensed & insured' without a number."
+          },
+          "sources": [
+            "https://speedwaylocksmithaz.com/",
+            "https://speedwaylocksmithaz.com/contact-us/"
+          ]
+        },
+        {
+          "name": "Andrews Lock and Key",
+          "address": "65 South Sycamore, Suite 1A Mesa, AZ 85202",
+          "address_note": "Based in Mesa, in the Phoenix metro. Caveat: the footer shows the phone as (480) 473-4022, which differs from 480-437-4022 elsewhere on the page, and one paragraph mentions 'electrical services', which looks like leftover template text.",
+          "phone": "480-437-4022",
+          "phone_note": "Footer shows (480) 473-4022; header and call buttons show 480-437-4022.",
+          "website": "https://www.andrewslockandkeyaz.com/",
+          "hours_and_emergency": "Site says 'Call us 24 hours a day' and describes itself as a 24-hour locksmith; commercial, residential and automotive.",
+          "services": [
+            "commercial",
+            "residential",
+            "automotive",
+            "emergency lockouts",
+            "safes"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Arizona has no locksmith license; no license number found on the homepage."
+          },
+          "sources": [
+            "https://www.andrewslockandkeyaz.com/"
+          ]
+        }
+      ],
+      "excluded": [
+        "Metro Lock and Safe LLC: open 24/7 and family-owned since 1999, but says it is fully mobile and publishes no street address.",
+        "Liza Locksmith LLC: 24/7 mobile, but no street address on its own site.",
+        "24/7 Locksmith Phoenix AZ (247phoenixlocksmith.com): lists only 'Dispatch point: W Tonto St'; directory-style template.",
+        "Pop-A-Lock Locksmiths of Mesa: national franchise; address shown only as 'Mesa, AZ'.",
+        "Alcatraz Lock (alcatrazlock.com): no street address found; 24/7 not clearly stated on the fetched page.",
+        "24 Hour Lock and Key Phoenix: site dropped the connection; could not be checked."
+      ]
+    },
+    {
+      "city": "Philadelphia",
+      "state": "PA",
+      "slug": "emergency-locksmith-philadelphia-pa",
+      "license_jurisdiction": "PA",
+      "verified_on": "2026-12-22",
+      "listings": [
+        {
+          "name": "Philadelphia Locksmiths",
+          "address": "5215 W Girard Avenue, Philadelphia, PA 19131",
+          "phone": "215-995-4740",
+          "website": "https://philadelphialocksmiths.com/",
+          "hours_and_emergency": "Storefront on West Girard Avenue; site says available 24/7 for all lockouts and urgent security issues; residential, commercial and automotive.",
+          "services": [
+            "residential",
+            "commercial",
+            "automotive",
+            "lockouts"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Pennsylvania has no locksmith license; no license or HIC number found on the homepage."
+          },
+          "sources": [
+            "https://philadelphialocksmiths.com/"
+          ]
+        },
+        {
+          "name": "Ben Locksmith",
+          "address": "443 W Girard Ave, Unit 3F, Philadelphia, PA 19123",
+          "phone": "(267) 585-6033",
+          "website": "https://ben-locksmith.com/",
+          "hours_and_emergency": "Open 24 hours, 7 days a week; residential, commercial, automotive and emergency locksmith service. Serving Philadelphia since 2018.",
+          "services": [
+            "residential",
+            "commercial",
+            "automotive",
+            "emergency lockouts"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Pennsylvania has no locksmith license; no license or HIC number found on the homepage."
+          },
+          "sources": [
+            "https://ben-locksmith.com/"
+          ]
+        },
+        {
+          "name": "Patriot Locksmith Philadelphia",
+          "address": "3133 Frankford Avenue, Philadelphia PA 19134",
+          "phone": "(215) 330-5050",
+          "website": "https://patriotlocksmithphiladelphia.com/",
+          "hours_and_emergency": "24/7 dispatch; answers calls 24 hours a day, 7 days a week, including weekends and holidays. House lockouts, rekeys, car keys, commercial locks. Locally owned, based in Northeast Philadelphia.",
+          "services": [
+            "house lockouts",
+            "rekeys",
+            "car keys",
+            "commercial locks"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Pennsylvania has no locksmith license; no license or HIC number found on the homepage."
+          },
+          "sources": [
+            "https://patriotlocksmithphiladelphia.com/"
+          ]
+        },
+        {
+          "name": "AM&PM Locksmith",
+          "address": "8540 Bustleton Avenue, Philadelphia, PA 19152",
+          "address_note": "Site also lists 620 N Hancock Street, Philadelphia, PA 19123, with hotline (215) 873-0209.",
+          "phone": "(215) 808-8227",
+          "phone_note": "Listed as '24/7 Service' line.",
+          "website": "https://ampmlocksmithphiladelphia.com/",
+          "hours_and_emergency": "Site advertises 24/7 service and a 24/7 immediate lockout hotline; residential, automotive and commercial. Established 2004.",
+          "services": [
+            "residential",
+            "automotive",
+            "commercial",
+            "lockouts"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Pennsylvania has no locksmith license; no license or HIC number found on the homepage."
+          },
+          "sources": [
+            "https://ampmlocksmithphiladelphia.com/"
+          ]
+        }
+      ],
+      "excluded": [
+        "South Philadelphia Locksmith (southphiladelphia-locksmith.com): 24/7, but its own site gives only 'Philadelphia, PA 19148', no street address; homepage shows two phone numbers, (267) 501-1634 and (215) 258-9982.",
+        "Jefferson Locksmith: open 6 AM to 11 PM, not 24 hours.",
+        "24/7 Philadelphia Locksmith (247philadelphia-locksmith.com): lists only 'Dispatch Point: Cherry St'; directory-style template.",
+        "iProLocksmith: 24/7 but no street address published.",
+        "Wilensky's Hardware and Locks: store hours only; no 24-hour claim.",
+        "KeyMe Locksmiths: national chain/kiosk operator."
+      ]
+    },
+    {
+      "city": "San Diego",
+      "state": "CA",
+      "slug": "emergency-locksmith-san-diego-ca",
+      "license_jurisdiction": "CA",
+      "verified_on": "2026-12-22",
+      "listings": [
+        {
+          "name": "Hi-Tech Lock & Key",
+          "address": "6535 Mission Gorge Rd, San Diego, CA 92120",
+          "phone": "(619) 642-0179",
+          "website": "https://hitechlockandkey.com/",
+          "hours_and_emergency": "Retail locksmith shop open Mon-Sat 9:00 AM-6:00 PM, plus a 24/7 mobile service team; dispatcher answers 24/7. Automotive, residential and commercial across San Diego County.",
+          "services": [
+            "automotive",
+            "residential",
+            "commercial",
+            "emergency lockouts"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Site says licensed, bonded and insured but shows no license number."
+          },
+          "sources": [
+            "https://hitechlockandkey.com/"
+          ]
+        },
+        {
+          "name": "Diego's Locksmith",
+          "address": "4745 Carolina Drive, San Diego, CA 92115",
+          "phone": "(619) 988-8121",
+          "phone_note": "Site also lists (619) 499-9949.",
+          "website": "https://www.sandiegoslocksmith.com/",
+          "hours_and_emergency": "Site says available 24/7 for emergency locksmith services for homes, businesses and vehicles.",
+          "services": [
+            "automotive",
+            "residential",
+            "commercial",
+            "emergency lockouts"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "Site says 'licensed professionals' but shows no license number."
+          },
+          "sources": [
+            "https://www.sandiegoslocksmith.com/"
+          ]
+        },
+        {
+          "name": "Alcatraz Locksmith",
+          "address": "871 Harold Pl suite 312, Chula Vista, CA 91914",
+          "address_note": "Based in Chula Vista, in San Diego County, not in San Diego city limits.",
+          "phone": "(619) 690-0000",
+          "website": "https://alcatrazlocksmith.com/",
+          "hours_and_emergency": "24/7 emergency locksmith services across San Diego County, including weekends and holidays. Family-owned, since 1995.",
+          "services": [
+            "emergency lockouts",
+            "residential",
+            "commercial",
+            "automotive"
+          ],
+          "license": {
+            "number": null,
+            "status": "not_listed_on_site",
+            "detail": "No license number found on the pages fetched."
+          },
+          "sources": [
+            "https://alcatrazlocksmith.com/",
+            "https://alcatrazlocksmith.com/san-diego/"
+          ]
+        }
+      ],
+      "excluded": [
+        "LocksmithSD: own contact page gives address only as 'San Diego County, CA' and shop hours 7AM-10PM.",
+        "San Diego Locksmith (locksmithsandiego.us): lists only 'Dispatch Point: 6th Ave'; directory-style template.",
+        "West Coast Locksmith San Diego page: lists a Woodland Hills (Los Angeles area) address; not local.",
+        "Busy Bees Locks & Keys: mobile hours end 5:30 PM, not 24-hour.",
+        "DupaKey (Pacific Beach): mobile hours Mon-Fri 8am-8pm, Sat 8am-6pm.",
+        "La Jolla Lock and Safe: no 24-hour claim found.",
+        "John's Lock & Safe Service: site could not be read."
+      ]
     }
   ]
 }
