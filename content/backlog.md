@@ -39,7 +39,7 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 31d. Emergency locksmith in Chicago, IL (`emergency-locksmith-chicago-il`) — listings: `content/verified-listings/cities.json` → Chicago (4 verified)
 - [x] 31e. Emergency locksmith in New York City, NY (`emergency-locksmith-new-york-city-ny`) — listings: `content/verified-listings/cities.json` → New York City (5 verified)
 - [x] 31f. Emergency locksmith in Dallas, TX (`emergency-locksmith-dallas-tx`) — listings: `content/verified-listings/cities.json` → Dallas (4 verified, checked 2026-12-22)
-- [ ] 31g. Emergency locksmith in San Antonio, TX (`emergency-locksmith-san-antonio-tx`) — listings: `content/verified-listings/cities.json` → San Antonio (3 verified, checked 2026-12-22)
+- [x] 31g. Emergency locksmith in San Antonio, TX (`emergency-locksmith-san-antonio-tx`) — listings: `content/verified-listings/cities.json` → San Antonio (3 verified, checked 2026-12-22)
 - [ ] 31h. Emergency locksmith in Phoenix, AZ (`emergency-locksmith-phoenix-az`) — listings: `content/verified-listings/cities.json` → Phoenix (4 verified, checked 2026-12-22; Arizona has no locksmith license)
 - [ ] 31i. Emergency locksmith in Philadelphia, PA (`emergency-locksmith-philadelphia-pa`) — listings: `content/verified-listings/cities.json` → Philadelphia (4 verified, checked 2026-12-22; Pennsylvania has no locksmith license)
 - [ ] 31j. Emergency locksmith in San Diego, CA (`emergency-locksmith-san-diego-ca`) — listings: `content/verified-listings/cities.json` → San Diego (3 verified, checked 2026-12-22)
