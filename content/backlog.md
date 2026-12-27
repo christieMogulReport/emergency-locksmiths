@@ -41,7 +41,7 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 31f. Emergency locksmith in Dallas, TX (`emergency-locksmith-dallas-tx`) — listings: `content/verified-listings/cities.json` → Dallas (4 verified, checked 2026-12-22)
 - [x] 31g. Emergency locksmith in San Antonio, TX (`emergency-locksmith-san-antonio-tx`) — listings: `content/verified-listings/cities.json` → San Antonio (3 verified, checked 2026-12-22)
 - [x] 31h. Emergency locksmith in Phoenix, AZ (`emergency-locksmith-phoenix-az`) — listings: `content/verified-listings/cities.json` → Phoenix (4 verified, checked 2026-12-22; Arizona has no locksmith license)
-- [ ] 31i. Emergency locksmith in Philadelphia, PA (`emergency-locksmith-philadelphia-pa`) — listings: `content/verified-listings/cities.json` → Philadelphia (4 verified, checked 2026-12-22; Pennsylvania has no locksmith license)
+- [x] 31i. Emergency locksmith in Philadelphia, PA (`emergency-locksmith-philadelphia-pa`) — listings: `content/verified-listings/cities.json` → Philadelphia (4 verified, checked 2026-12-22; Pennsylvania has no locksmith license)
 - [ ] 31j. Emergency locksmith in San Diego, CA (`emergency-locksmith-san-diego-ca`) — listings: `content/verified-listings/cities.json` → San Diego (3 verified, checked 2026-12-22)
 
 **City pages (item 31): repeatable structure.** Verified local locksmiths for the first five cities are saved in `content/verified-listings/cities.json` (see `content/verified-listings/README.md`), checked 2026-12-18; Dallas, San Antonio, Phoenix, Philadelphia and San Diego were added and checked 2026-12-22. Build one city page per night, in the order below. Each city page uses the same structure:
