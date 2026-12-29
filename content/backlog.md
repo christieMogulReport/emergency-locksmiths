@@ -51,3 +51,10 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 4. **Scam warning signs** for that city, linked to `/how-to-tell-if-locksmith-is-scam-checklist/` and `/how-to-find-legitimate-24-hour-locksmith/`. Keep lead-gen and pay-per-call links off these pages.
 5. **Verified local locksmiths table** from `content/verified-listings/cities.json`: name, street address, phone, website, 24/7 or emergency scope, and license status exactly as recorded (`verified_official`, `self_reported_on_site`, or `not_listed_on_site`). Say "call to confirm" and give the verification date. Re-check each business's site and license on the night of publishing; drop any that no longer check out, and never add unverified businesses.
 - [x] 32. Locksmith costs on holidays (Thanksgiving, Christmas, New Year's) and how to avoid the holiday markup (`locksmith-holiday-cost-thanksgiving-christmas`)
+
+**Added 2026-12-28 (items 1–32 all published).** New in-niche ideas, ranked by expected winter/everyday demand; X lockout chatter on 2026-12-28 showed frozen-lock posts, so 33 went first.
+- [x] 33. Frozen lock on your car or front door: how to thaw it safely and when to call a 24-hour locksmith (`frozen-lock-car-or-house-what-to-do`)
+- [ ] 34. Will a locksmith ask for ID or proof of address? What legitimate locksmiths require before opening a door (`locksmith-id-proof-of-residence`)
+- [ ] 35. Key won't turn in the lock or car ignition: causes and when to call a locksmith (`key-wont-turn-in-lock-or-ignition`)
+- [ ] 36. Can police or the fire department unlock your house or car? (`can-police-fire-department-unlock-door`)
+- [ ] 37. Locked out on New Year's Eve or New Year's Day: who's open and what it costs (`locked-out-new-years-locksmith`)
