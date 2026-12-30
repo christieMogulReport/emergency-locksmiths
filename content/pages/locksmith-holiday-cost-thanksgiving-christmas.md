@@ -33,6 +33,8 @@ On a holiday, the person who answers is giving up a day with their own family, a
 
 **What to take from this:** for a plain home or car lockout on Thanksgiving, Christmas, or New Year's, something **around $150 to $300 all-in** is a reasonable expectation in much of the country, and big cities and late-night hours can push it higher. That's our reading of the sources above, not a quote, so call to confirm.
 
+For the year-end holiday specifically, including who's open and what to ask when a call runs past midnight, see [Locked out on New Year's Eve or New Year's Day](/locked-out-new-years-locksmith/).
+
 **About the sources.** The Locksmith Ledger numbers are a trade magazine's reader survey of working locksmiths, which it says is "not a scientific poll," with prices generally higher in big cities. Angi says its figures come from 16,505 projects reported by its pros. Fixr and HomeGuide are cost-guide sites; Fixr's page was last updated in January 2025, so treat it as a floor rather than a 2026 price. LockAtlas is a NYC-focused locksmith directory, so its ranges describe New York, not the whole country.
 
 ## Before you pay a holiday rate: the free (or cheaper) options
