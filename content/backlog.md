@@ -55,6 +55,6 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 **Added 2026-12-28 (items 1–32 all published).** New in-niche ideas, ranked by expected winter/everyday demand; X lockout chatter on 2026-12-28 showed frozen-lock posts, so 33 went first.
 - [x] 33. Frozen lock on your car or front door: how to thaw it safely and when to call a 24-hour locksmith (`frozen-lock-car-or-house-what-to-do`)
 - [x] 34. Will a locksmith ask for ID or proof of address? What legitimate locksmiths require before opening a door (`locksmith-id-proof-of-residence`)
-- [ ] 35. Key won't turn in the lock or car ignition: causes and when to call a locksmith (`key-wont-turn-in-lock-or-ignition`)
+- [x] 35. Key won't turn in the lock or car ignition: causes and when to call a locksmith (`key-wont-turn-in-lock-or-ignition`)
 - [ ] 36. Can police or the fire department unlock your house or car? (`can-police-fire-department-unlock-door`)
 - [x] 37. Locked out on New Year's Eve or New Year's Day: who's open and what it costs (`locked-out-new-years-locksmith`)
