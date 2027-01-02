@@ -56,5 +56,5 @@ Ranked by **expected** search demand (high-intent, everyday problems first). The
 - [x] 33. Frozen lock on your car or front door: how to thaw it safely and when to call a 24-hour locksmith (`frozen-lock-car-or-house-what-to-do`)
 - [x] 34. Will a locksmith ask for ID or proof of address? What legitimate locksmiths require before opening a door (`locksmith-id-proof-of-residence`)
 - [x] 35. Key won't turn in the lock or car ignition: causes and when to call a locksmith (`key-wont-turn-in-lock-or-ignition`)
-- [ ] 36. Can police or the fire department unlock your house or car? (`can-police-fire-department-unlock-door`)
+- [x] 36. Can police or the fire department unlock your house or car? (`can-police-fire-department-unlock-door`)
 - [x] 37. Locked out on New Year's Eve or New Year's Day: who's open and what it costs (`locked-out-new-years-locksmith`)
